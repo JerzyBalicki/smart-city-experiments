@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use resources associated with our published research, please cite the corresponding scientific article."
+title: "Quantum Smart City Research Platform"
+type: software
+authors:
+  - family-names: Balicki
+    given-names: Jerzy
+
+repository-code: "https://github.com/JerzyBalicki/smart-city-experiments"
+url: "https://jerzybalicki.github.io/smart-city-experiments/"
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Balicki
+      given-names: Jerzy
+    - family-names: Balicka
+      given-names: Honorata
+    - family-names: Bojaruniec
+      given-names: Piotr
+    - family-names: Dryja
+      given-names: Piotr
+    - family-names: Zakidalski
+      given-names: Marcin
+
+  title: "Quantum and Multi-Objective Models for Deep Learning in Smart City Systems"
+  journal: "Applied Sciences"
+  year: 2026
+  volume: 16
+  issue: 24
+  notes: "Article 12407"
+  doi: "10.3390/app162412407"
+  url: "https://doi.org/10.3390/app162412407"
